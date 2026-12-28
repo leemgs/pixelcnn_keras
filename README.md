@@ -1,9 +1,21 @@
 # pixelcnn_keras #
 #### This is keras implementation of Gated PixelCNN model as proposed in [Conditional Image Generation with PixelCNN Decoders](https://arxiv.org/abs/1606.05328).
-- Plese let me know if you find any issues or bugs:
+- Please let me know if you find any issues or bugs:
 https://github.com/suga93/pixelcnn_keras/issues
 
 
+
+## Source snapshot and verification
+
+The checked-in code includes model layers and utilities under `core/`, training entry points `train_keras_datasets.py` and `train_mnist.py`, generation via `predict_keras_datasets.py`, sample configurations in `configs/`, and a historical Docker environment in `docker/`. The Python/Keras/TensorFlow versions below are the original requirements, not a guarantee of compatibility with modern frameworks.
+
+A syntax-only check (without importing TensorFlow or training a model) is:
+
+```bash
+python3 -m compileall -q core train_mnist.py train_keras_datasets.py predict_keras_datasets.py
+```
+
+Full model execution, GPU compatibility and checkpoint loading require a matching legacy environment; no source modernization is claimed.
 
 ## Requirements ##
 
